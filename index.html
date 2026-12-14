@@ -1,0 +1,838 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KKORI, Korean Bakery & Specialty Coffee.">
+  <title>KKORI | Korean Bakery & Specialty Coffee</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header" id="arriba">
+    <a class="brand" href="#inicio" aria-label="KKORI, ir al inicio">
+      <img class="brand__icon" src="img/logo.png" alt="">
+      <span class="brand__wordmark">
+        <strong class="brand__name">KKORI</strong>
+        <small class="brand__description">KOREAN BAKERY &amp; SPECIALTY COFFEE</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Abrir navegación" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="nav__link" href="#inicio">Inicio</a>
+      <a class="nav__link" href="#carta">Menú</a>
+      <a class="nav__link" href="#reposteria">Repostería</a>
+      <a class="nav__link" href="#nosotros">Nosotros</a>
+      <a class="nav__link" href="#experiencia">Experiencia</a>
+      <a class="nav__link" href="#favoritos">Favoritos <span class="favorites-count" id="favorites-count">0</span></a>
+      <a class="nav__link" href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- INICIO -->
+    <section class="hero" id="inicio">
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">KOREAN BAKERY &amp; SPECIALTY COFFEE</p>
+          <h1 class="hero__title">Un pequeño rincón de Corea para disfrutar</h1>
+          <p class="hero__description">Café, matcha, bebidas y repostería inspirada en Asia, preparados con cariño.</p>
+          <a class="button button--dark" href="https://taplink.cc/kkori?utm_source=ig&utm_medium=social&utm_content=link_in_bio">
+            Descubre nuestro menú <span aria-hidden="true">↗</span>
+          </a>
+          <p class="hero__note">Sabor coreano, trato cercano.</p>
+        </div>
+
+        <figure class="hero__visual">
+          <img src="img/bebidas-kkori.jpg" alt="Bebidas especiales de KKORI">
+          <figcaption class="hero__caption">
+            <span>MATCHA, UBE &amp; MOMENTOS BONITOS</span>
+            <span>Hecho con cariño, en KKORI</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FAVORITOS -->
+    <section class="menu" id="menu">
+      <div class="section__inner">
+        <div class="section-heading section-heading--menu">
+          <div class="section-heading__content">
+            <p class="eyebrow">EL MENÚ · SABORES QUE APETECEN</p>
+            <h2 class="section-heading__title">Tus nuevos favoritos.</h2>
+            <p class="section-heading__description">Descubre algunas de nuestras bebidas favoritas.</p>
+          </div>
+          <a class="text-link" href="#carta">Ver el menú completo ↗</a>
+        </div>
+
+        <div class="menu-tabs" role="group" aria-label="Filtrar productos">
+          <button class="menu-tabs__link menu-tabs__link--active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="menu-tabs__link" type="button" data-filter="bebidas" aria-pressed="false">Bebidas</button>
+          <button class="menu-tabs__link" type="button" data-filter="cafe" aria-pressed="false">Café</button>
+          <button class="menu-tabs__link" type="button" data-filter="reposteria" aria-pressed="false">Repostería</button>
+        </div>
+
+        <div class="product-grid" id="bebidas">
+          <article class="product-card" data-category="bebidas" data-name="Ube Matcha" data-price="6,80 €" data-description="Una combinación de ube y matcha para disfrutar dos sabores en una bebida." data-image="img/ube-matcha.jpg">
+            <button class="product-card__image-button" type="button" data-product-open aria-label="Ver detalles de Ube Matcha">
+              <img class="product-card__image" src="img/ube-matcha.jpg" alt="Ube Matcha">
+            </button>
+            <div class="product-card__heading">
+              <h3 class="product-card__title">Ube Matcha</h3>
+              <button class="favorite-button" type="button" aria-label="Añadir Ube Matcha a favoritos" aria-pressed="false" data-favorite><span aria-hidden="true">♡</span></button>
+            </div>
+            <p class="product-card__description">Una combinación de ube y matcha para disfrutar dos sabores en una bebida.</p>
+            <button class="product-card__link" type="button" data-product-open>Ver producto ↗</button>
+          </article>
+
+          <article class="product-card" data-category="bebidas" data-name="Nube Matcha Coco" data-price="6,80 €" data-description="Una bebida cremosa de matcha y coco, inspirada en la especialidad de KKORI." data-image="img/ube-matcha-coco.jpg">
+            <button class="product-card__image-button" type="button" data-product-open aria-label="Ver detalles de Nube Matcha Coco">
+              <img class="product-card__image" src="img/ube-matcha-coco.jpg" alt="Nube Matcha Coco">
+            </button>
+            <div class="product-card__heading">
+              <h3 class="product-card__title">Nube Matcha Coco</h3>
+              <button class="favorite-button" type="button" aria-label="Añadir Nube Matcha Coco a favoritos" aria-pressed="false" data-favorite><span aria-hidden="true">♡</span></button>
+            </div>
+            <p class="product-card__description">Una bebida cremosa de matcha y coco, inspirada en la especialidad de KKORI.</p>
+            <button class="product-card__link" type="button" data-product-open>Ver producto ↗</button>
+          </article>
+
+          <article class="product-card" data-category="cafe" data-name="Specialty Coffee" data-price="Consultar carta" data-description="Café preparado con cuidado para disfrutar cada momento." data-image="img/cafe-kkori.jpg">
+            <button class="product-card__image-button" type="button" data-product-open aria-label="Ver detalles de Specialty Coffee">
+              <img class="product-card__image" src="img/cafe-kkori.jpg" alt="Specialty Coffee">
+            </button>
+            <div class="product-card__heading">
+              <h3 class="product-card__title">Specialty Coffee</h3>
+              <button class="favorite-button" type="button" aria-label="Añadir Specialty Coffee a favoritos" aria-pressed="false" data-favorite><span aria-hidden="true">♡</span></button>
+            </div>
+            <p class="product-card__description">Café preparado con cuidado para disfrutar cada momento.</p>
+            <button class="product-card__link" type="button" data-product-open>Ver producto ↗</button>
+          </article>
+
+          <article class="product-card" data-category="reposteria" data-name="Tarta de fresa" data-price="6,90 €" data-description="Korean Strawberry Shortcake: una tarta delicada para disfrutar y compartir." data-image="img/menu-tartas.jpg">
+            <button class="product-card__image-button" type="button" data-product-open aria-label="Ver detalles de Tarta de fresa">
+              <img class="product-card__image" src="img/menu-tartas.jpg" alt="Tarta de fresa">
+            </button>
+            <div class="product-card__heading">
+              <h3 class="product-card__title">Tarta de fresa</h3>
+              <button class="favorite-button" type="button" aria-label="Añadir Tarta de fresa a favoritos" aria-pressed="false" data-favorite><span aria-hidden="true">♡</span></button>
+            </div>
+            <p class="product-card__description">Korean Strawberry Shortcake, una de las tartas de la casa.</p>
+            <button class="product-card__link" type="button" data-product-open>Ver producto ↗</button>
+          </article>
+        </div>
+
+        <div class="menu-location">
+          <p class="menu-location__text">¿Quieres visitarnos? Encuentra tu próximo momento KKORI.</p>
+          <a class="text-link" href="https://maps.app.goo.gl/MRT4roegBH53fXdBA" target="_blank" rel="noopener noreferrer">Cómo llegar ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAVORITOS GUARDADOS -->
+    <section class="favorites-section" id="favoritos">
+      <div class="section__inner">
+        <p class="eyebrow">TU PEQUEÑA SELECCIÓN</p>
+        <div class="favorites-section__heading">
+          <div>
+            <h2 class="section-heading__title">Tus favoritos ♡</h2>
+            <p class="section-heading__description">Guarda los sabores que más te gustan y vuelve a ellos cuando quieras.</p>
+          </div>
+          <span class="favorites-section__total" id="favorites-total">0 guardados</span>
+        </div>
+        <div class="favorites-list" id="favorites-list">
+          <p class="favorites-empty" id="favorites-empty">Todavía no has guardado ningún favorito. Pulsa el corazón de un producto para añadirlo aquí.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARTA COMPLETA -->
+    <section class="menu-detail" id="carta">
+
+      <div class="menu-detail__intro">
+        <div class="menu-detail__intro-copy">
+          <p class="eyebrow">LA CARTA KKORI</p>
+          <h2 class="menu-detail__main-title">Nuestro<br>menú</h2>
+          <p class="menu-detail__subtitle">Pequeños momentos, grandes sabores</p>
+        </div>
+        <img class="menu-detail__cover" src="img/menu-portada.jpg" alt="Café y porciones de tarta de KKORI">
+      </div>
+
+      <!-- 01 BEBIDAS -->
+      <div class="menu-category menu-category--cream" id="bebidas-carta">
+        <img class="menu-category__image" src="img/menu-bebidas.jpg" alt="Café con arte latte">
+
+        <div class="menu-category__content">
+          <p class="eyebrow">01 / BEBIDAS ESPECIALES Y CAFÉ</p>
+          <h3 class="menu-category__title">Bebidas especiales y café</h3>
+
+          <ul class="menu-list">
+            <li class="menu-list__item"><span>Busan Verde</span><span>6,80 €</span></li>
+            <li class="menu-list__item"><span>Busan Ube</span><span>6,80 €</span></li>
+            <li class="menu-list__item"><span>Café Artemisa</span><span>5,60 €</span></li>
+            <li class="menu-list__item"><span>Nube Café Artemisa</span><span>6,20 €</span></li>
+            <li class="menu-list__item"><span>Matcha con frutas</span><span>5,60 €</span></li>
+            <li class="menu-list__item"><span>Otras variedades de café y latte coreano</span><span>3,50 € a 6,80 €</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 02 TARTAS -->
+      <div class="menu-category menu-category--lavender menu-category--reverse" id="tartas">
+        <div class="menu-category__content">
+          <p class="eyebrow">02 / TARTAS DE LA CASA</p>
+          <h3 class="menu-category__title">Tartas de la casa</h3>
+
+          <ul class="menu-list">
+            <li class="menu-list__item"><span>Tarta de fresa (Korean Strawberry Shortcake)</span><span>6,90 €</span></li>
+            <li class="menu-list__item"><span>Tarta de Oreo</span><span>6,30 €</span></li>
+            <li class="menu-list__item"><span>Tarta de Lotus</span><span>6,30 €</span></li>
+            <li class="menu-list__item"><span>Tarta de arándano</span><span>6,30 €</span></li>
+          </ul>
+
+          <p class="menu-category__note">Sabores rotativos de matcha y chocolate (consultar disponibilidad en mostrador).</p>
+        </div>
+
+        <img class="menu-category__image" src="img/menu-tartas.jpg" alt="Tarta decorada de KKORI">
+      </div>
+
+      <!-- 03 DULCES -->
+      <div class="menu-category menu-category--cream" id="dulces">
+        <img class="menu-category__image" src="img/menu-dulces.jpg" alt="Selección de dulces y repostería">
+
+        <div class="menu-category__content">
+          <p class="eyebrow">03 / DULCES Y REPOSTERÍA</p>
+          <h3 class="menu-category__title">Dulces y repostería</h3>
+
+          <ul class="menu-list">
+            <li class="menu-list__item"><span>Honey Bread</span><span>7,90 €</span></li>
+            <li class="menu-list__item"><span>Banana Bread (sin gluten, azúcar ni lactosa)</span><span>4,80 €</span></li>
+            <li class="menu-list__item"><span>Scones</span><span>4,00 €</span></li>
+            <li class="menu-list__item"><span>Galletas artesanales</span><span>3,50 € a 3,80 €</span></li>
+            <li class="menu-list__item"><span>Macarons individuales o en caja</span><span></span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 04 SALADOS -->
+      <div class="menu-category menu-category--cream menu-category--reverse" id="bagels">
+        <div class="menu-category__content">
+          <p class="eyebrow">04 / SALADOS Y BAGELS</p>
+          <h3 class="menu-category__title">Salados y bagels</h3>
+
+          <ul class="menu-list">
+            <li class="menu-list__item"><span>Bagel de salmón</span><span>11,40 €</span></li>
+            <li class="menu-list__item"><span>Bagel de pastrami</span><span>10,90 €</span></li>
+            <li class="menu-list__item"><span>Bagel de shiitake con burrata</span><span>9,80 €</span></li>
+            <li class="menu-list__item"><span>Bagel de crema de cacahuete y plátano</span><span>6,80 €</span></li>
+            <li class="menu-list__item"><span>Sándwiches mixtos</span><span></span></li>
+          </ul>
+        </div>
+
+        <img class="menu-category__image" src="img/menu-bagels.jpg" alt="Bagel preparado en KKORI">
+      </div>
+
+      <!-- 05 HELADO MATCHA -->
+      <section class="menu-category menu-category--lavender menu-category--icecream" id="helado" aria-labelledby="icecream-title">
+        <div class="menu-category__content">
+          <p class="eyebrow">05 / UN MOMENTO VERDE</p>
+          <h3 class="menu-category__title" id="icecream-title">Helado de matcha</h3>
+          <p class="icecream__description">Cremoso, delicado y con el carácter vegetal del té verde japonés. Una pausa diferente para disfrutar en cualquier momento.</p>
+          <div class="icecream__price-row">
+            <span class="icecream__price-label">Un pequeño capricho</span>
+            <strong class="icecream__price">7,00 €</strong>
+          </div>
+
+          <div class="icecream__discovery">
+            <p class="icecream__discovery-label">DESCUBRE EL MATCHA</p>
+            <div class="icecream__tabs" role="tablist" aria-label="Información sobre el matcha">
+              <button class="icecream__tab is-active" id="matcha-tab-origin" type="button" role="tab" aria-selected="true" aria-controls="matcha-panel" data-matcha-tab="origin">Su origen</button>
+              <button class="icecream__tab" id="matcha-tab-flavor" type="button" role="tab" aria-selected="false" aria-controls="matcha-panel" data-matcha-tab="flavor" tabindex="-1">Su sabor</button>
+              <button class="icecream__tab" id="matcha-tab-properties" type="button" role="tab" aria-selected="false" aria-controls="matcha-panel" data-matcha-tab="properties" tabindex="-1">Propiedades</button>
+            </div>
+            <div class="icecream__panel" id="matcha-panel" role="tabpanel" aria-live="polite" aria-labelledby="matcha-tab-origin">
+              <h4 class="icecream__panel-title">Una tradición japonesa</h4>
+              <p>El matcha es té verde molido en un polvo muy fino, utilizado desde hace siglos en Japón y especialmente presente en la ceremonia del té.</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="icecream__visual">
+          <img class="menu-category__image" src="img/menu-helado.jpg" alt="Helado de matcha servido en un cuenco blanco sobre un plato lila">
+          <figcaption class="icecream__image-caption">Sabor coreano, trato cercano.</figcaption>
+        </figure>
+      </section>
+
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="about" id="nosotros">
+      <div class="about__inner">
+      <img class="about__image" src="img/frase-kkori.jpg" alt="Nuestra esencia KKORI">
+        <div class="about__copy">
+          <p class="eyebrow">NUESTRA ESENCIA</p>
+          <h2 class="about__title">Un lugar, mil momentos, un mismo corazón.</h2>
+          <p class="about__text">KKORI nace con el propósito de ser más que una simple cafetería: un punto de encuentro donde la vibrante cultura madrileña y la sensibilidad de las cafeterías coreanas se fusionan.</p>
+          <p class="about__text">Un refugio acogedor para todos. Para parar, compartir y disfrutar de algo rico, a tu ritmo.</p>
+          <span class="about__signature">Sabor coreano, trato cercano.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPOSTERÍA -->
+    <section class="bakery" id="reposteria">
+      <div class="section__inner">
+
+        <div class="section-heading section-heading--bakery">
+          <div class="section-heading__content">
+            <p class="eyebrow">REPOSTERÍA · PEQUEÑAS CELEBRACIONES</p>
+            <h2 class="section-heading__title">Dulces para recordar.</h2>
+          </div>
+          <p class="section-heading__description">Propuestas inspiradas en sabores asiáticos<br class="desktop-break"> para acompañar tus momentos especiales.</p>
+        </div>
+
+        <div class="bakery__layout">
+          <figure class="bakery__feature">
+            <img class="bakery__image" src="img/experiencia-torta.jpg" alt="Torta especial decorada de KKORI">
+            <figcaption class="bakery__caption">Tortas que hacen especial cualquier momento.</figcaption>
+          </figure>
+
+          <div class="bakery__side">
+            <img class="bakery__image" src="img/experiencia-kkori-3.png" alt="Postre y bebida de KKORI">
+            <h3 class="bakery__title">Un momento para disfrutar</h3>
+            <p class="bakery__text">Descubre los sabores y las propuestas dulces de KKORI. Consulta las opciones disponibles o personaliza tu torta.</p>
+            <a class="text-link" href="https://whatsform.com/alad2t" target="_blank" rel="noopener noreferrer">Personaliza tu torta ↗</a>
+          </div>
+        </div>
+
+        <div class="cake-builder" id="personaliza-tu-tarta">
+          <div class="cake-builder__intro">
+            <p class="eyebrow">UN DULCE HECHO A TU MANERA</p>
+            <h3 class="cake-builder__title">Imagina tu tarta.</h3>
+            <p class="cake-builder__description">Elige algunas ideas para contarnos cómo te gustaría. KKORI podrá confirmar disponibilidad y presupuesto.</p>
+          </div>
+          <form class="cake-form" id="cake-form">
+            <label class="cake-form__field">
+              <span>Tamaño</span>
+              <select name="size" required>
+                <option value="Pequeña">Pequeña</option>
+                <option value="Mediana" selected>Mediana</option>
+                <option value="Grande">Grande</option>
+              </select>
+            </label>
+            <label class="cake-form__field">
+              <span>Sabor</span>
+              <select name="flavor" required>
+                <option>Fresa</option>
+                <option>Oreo</option>
+                <option>Lotus</option>
+                <option>Arándano</option>
+                <option>Otro / por consultar</option>
+              </select>
+            </label>
+            <label class="cake-form__field">
+              <span>Estilo de decoración</span>
+              <select name="decoration" required>
+                <option>Minimalista</option>
+                <option>Kawaii</option>
+                <option>Romántica</option>
+                <option>Personalizada</option>
+              </select>
+            </label>
+            <label class="cake-form__field cake-form__field--wide">
+              <span>Mensaje para la tarta (opcional)</span>
+              <input type="text" name="message" maxlength="60" placeholder="Ej. Happy Birthday">
+            </label>
+            <div class="cake-form__summary" id="cake-summary" aria-live="polite">
+              <strong>Tu idea KKORI</strong>
+              <span>Tamaño: Mediana · Sabor: Fresa · Decoración: Minimalista</span>
+            </div>
+            <button class="button button--dark cake-form__submit" type="submit">Enviar mi idea ↗</button>
+            <p class="cake-form__note">Esta solicitud no confirma un pedido ni un precio. El equipo de KKORI deberá confirmar los detalles.</p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="experience" id="experiencia">
+      <div class="section__inner">
+
+        <div class="section-heading section-heading--experience">
+          <div class="section-heading__content">
+            <p class="eyebrow">LA EXPERIENCIA KKORI</p>
+            <h2 class="section-heading__title">Quédate un ratito más.</h2>
+            <p class="section-heading__description">Un toque coreano, un corazón acogedor.</p>
+          </div>
+
+          <a class="text-link" href="https://www.instagram.com/kkori.cake.coffee/" target="_blank" rel="noopener noreferrer">@kkori.cake.coffee ↗</a>
+        </div>
+
+        <div class="experience-grid">
+          <article class="experience-card">
+            <button class="gallery-image-button" type="button" data-gallery-open aria-label="Ampliar fotografía: Tu rincón favorito"><img class="experience-card__image" src="img/experiencia-kkori-1.png" alt="El espacio acogedor de KKORI"></button>
+            <h3 class="experience-card__title">Tu rincón favorito</h3>
+            <p class="experience-card__text">Un espacio para bajar el ritmo.</p>
+          </article>
+
+          <article class="experience-card">
+            <button class="gallery-image-button" type="button" data-gallery-open aria-label="Ampliar fotografía: Preparado con cariño"><img class="experience-card__image" src="img/experiencia-kkori-2.png" alt="Preparación artesanal de una bebida matcha"></button>
+            <h3 class="experience-card__title">Preparado con cariño</h3>
+            <p class="experience-card__text">El cuidado está en cada detalle.</p>
+          </article>
+
+          <article class="experience-card">
+            <button class="gallery-image-button" type="button" data-gallery-open aria-label="Ampliar fotografía: Mejor en buena compañía"><img class="experience-card__image" src="img/experiencia-kkori-3.png" alt="Una bebida y un dulce para compartir"></button>
+            <h3 class="experience-card__title">Mejor en buena compañía</h3>
+            <p class="experience-card__text">Café, algo dulce y tiempo para ti.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact" id="contacto">
+      <div class="contact__inner">
+        <div class="contact__content">
+          <p class="eyebrow">ENCUÉNTRANOS</p>
+          <h2 class="contact__title">Nos vemos en KKORI.</h2>
+          <p class="contact__text">Tu próximo café, tu nuevo dulce favorito.<br>Te esperamos para compartir un momento bonito.</p>
+        </div>
+
+        <div class="contact__actions">
+          <a class="button button--dark" href="https://maps.app.goo.gl/MRT4roegBH53fXdBA" target="_blank" rel="noopener noreferrer">
+            Cómo llegar a KKORI <span aria-hidden="true">↗</span>
+          </a>
+          <a class="text-link" href="https://www.instagram.com/kkori.cake.coffee/" target="_blank" rel="noopener noreferrer">Instagram · @kkori.cake.coffee ↗</a>
+          <small class="contact__note">Síguenos para conocer nuestras bebidas, especialidades y novedades.</small>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top">
+      <a class="brand brand--footer" href="#inicio" aria-label="KKORI, volver al inicio">
+        <img class="brand__icon" src="img/logo.png" alt="">
+        <span class="brand__wordmark">
+          <strong class="brand__name">KKORI</strong>
+          <small class="brand__description">KOREAN BAKERY &amp; SPECIALTY COFFEE</small>
+        </span>
+      </a>
+
+      <nav class="footer__nav" aria-label="Navegación del pie de página">
+        <a href="#inicio">Inicio</a>
+        <a href="#carta">Menú</a>
+        <a href="#reposteria">Repostería</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#favoritos">Favoritos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <small>© 2026 KKORI · Korean Bakery &amp; Specialty Coffee</small>
+      <small>Sabor coreano, trato cercano.</small>
+    </div>
+  </footer>
+
+
+  <!-- VENTANA DE DETALLE DE PRODUCTO -->
+  <dialog class="product-dialog" id="product-dialog" aria-labelledby="product-dialog-title">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="Cerrar">×</button>
+    <img class="product-dialog__image" id="product-dialog-image" src="" alt="">
+    <div class="product-dialog__content">
+      <p class="eyebrow">UN FAVORITO KKORI</p>
+      <h2 class="product-dialog__title" id="product-dialog-title"></h2>
+      <p class="product-dialog__description" id="product-dialog-description"></p>
+      <strong class="product-dialog__price" id="product-dialog-price"></strong>
+      <a class="button button--dark" id="product-dialog-contact" href="https://taplink.cc/kkori?utm_source=web&utm_medium=product">Consultar este producto ↗</a>
+    </div>
+  </dialog>
+
+  <!-- VISOR DE GALERÍA -->
+  <dialog class="gallery-dialog" id="gallery-dialog" aria-label="Fotografía ampliada">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="Cerrar">×</button>
+    <img id="gallery-dialog-image" src="" alt="">
+    <p id="gallery-dialog-caption"></p>
+  </dialog>
+
+  <aside class="kkori-music" aria-label="Música de KKORI">
+    <p class="kkori-music__label">UN MOMENTITO MUSICAL · BTS ♡</p>
+    <iframe
+      class="kkori-music__player"
+      title="Escuchar Pied Piper de BTS en Spotify"
+      src="https://open.spotify.com/embed/track/1ZPeaPDjQOOC8hw1mNjyjF?utm_source=generator&theme=0"
+      width="320"
+      height="80"
+      frameborder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy">
+    </iframe>
+  </aside>
+
+  <!-- ASISTENTE VIRTUAL MINA -->
+  <div class="mina" id="mina">
+    <section class="mina__panel" id="mina-panel" aria-label="Chat con Mina" aria-hidden="true">
+      <header class="mina__header">
+        <img class="mina__avatar" src="img/logo.png" alt="Logo original de KKORI">
+        <div class="mina__identity">
+          <strong class="mina__name">Mina</strong>
+          <span class="mina__status"><span class="mina__status-dot"></span> Asistente virtual de KKORI</span>
+        </div>
+        <button class="mina__close" id="mina-close" type="button" aria-label="Cerrar chat">×</button>
+      </header>
+      <div class="mina__messages" id="mina-messages" aria-live="polite">
+        <div class="mina__message mina__message--bot">
+          ¡Holiii! Soy Mina ♡ Estoy aquí para ayudarte a descubrir KKORI. ¿Qué te apetece saber?
+        </div>
+      </div>
+      <div class="mina__quick-replies" id="mina-quick-replies">
+        <button class="mina__quick-button" type="button" data-mina-choice="menu">Ver el menú</button>
+        <button class="mina__quick-button" type="button" data-mina-choice="cakes">Quiero una tarta</button>
+        <button class="mina__quick-button" type="button" data-mina-choice="matcha">Bebidas y matcha</button>
+        <button class="mina__quick-button" type="button" data-mina-choice="location">¿Dónde estáis?</button>
+      </div>
+      <form class="mina__form" id="mina-form">
+        <label class="mina__sr-only" for="mina-input">Escribe tu mensaje</label>
+        <input class="mina__input" id="mina-input" type="text" placeholder="Escribe tu pregunta..." autocomplete="off" maxlength="300">
+        <button class="mina__send" type="submit" aria-label="Enviar mensaje">➤</button>
+      </form>
+      <a class="mina__whatsapp" id="mina-whatsapp" href="https://wa.me/34641237467?text=Hola%20KKORI%2C%20vengo%20desde%20la%20web%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer">
+        Hablar con el equipo por WhatsApp ↗
+      </a>
+      <p class="mina__disclaimer">Mina ofrece información orientativa. El equipo de KKORI confirma disponibilidad y pedidos.</p>
+    </section>
+    <button class="mina__launcher" id="mina-launcher" type="button" aria-expanded="false" aria-controls="mina-panel" aria-label="Abrir chat con Mina">
+      <span class="mina__launcher-icon" aria-hidden="true">✳</span>
+      <span>Habla con Mina</span>
+      <span class="mina__launcher-dot" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <script>
+    // Para activar WhatsApp directamente, escribe el número oficial de KKORI
+    // con prefijo de país y sin +, espacios ni guiones. Ejemplo: 34XXXXXXXXX
+    const WHATSAPP_NUMBER = "34641237467";
+
+    const navToggle = document.querySelector('.nav-toggle');
+    const navigation = document.querySelector('.nav');
+
+    navToggle.addEventListener('click', () => {
+      const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!isOpen));
+      navigation.classList.toggle('nav--open', !isOpen);
+    });
+
+    navigation.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        navToggle.setAttribute('aria-expanded', 'false');
+        navigation.classList.remove('nav--open');
+      });
+    });
+
+    // FILTROS DEL MENÚ
+    const filterButtons = document.querySelectorAll('[data-filter]');
+    const productCards = document.querySelectorAll('.product-card');
+
+    filterButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        const selectedFilter = button.dataset.filter;
+        filterButtons.forEach((item) => {
+          const active = item === button;
+          item.classList.toggle('menu-tabs__link--active', active);
+          item.setAttribute('aria-pressed', String(active));
+        });
+        productCards.forEach((card) => {
+          card.hidden = selectedFilter !== 'todos' && card.dataset.category !== selectedFilter;
+        });
+      });
+    });
+
+    // FAVORITOS: se guardan en el navegador del usuario.
+    const FAVORITES_KEY = 'kkori-favorites-v1';
+    let favorites = JSON.parse(localStorage.getItem(FAVORITES_KEY) || '[]');
+    const favoritesList = document.getElementById('favorites-list');
+    const favoritesEmpty = document.getElementById('favorites-empty');
+
+    function saveFavorites() {
+      localStorage.setItem(FAVORITES_KEY, JSON.stringify(favorites));
+      renderFavorites();
+      updateFavoriteButtons();
+    }
+
+    function updateFavoriteButtons() {
+      document.querySelectorAll('[data-favorite]').forEach((button) => {
+        const card = button.closest('.product-card');
+        const isSaved = favorites.includes(card.dataset.name);
+        button.classList.toggle('is-saved', isSaved);
+        button.setAttribute('aria-pressed', String(isSaved));
+        button.setAttribute('aria-label', `${isSaved ? 'Quitar' : 'Añadir'} ${card.dataset.name} ${isSaved ? 'de' : 'a'} favoritos`);
+        button.querySelector('span').textContent = isSaved ? '♥' : '♡';
+      });
+      const count = favorites.length;
+      document.getElementById('favorites-count').textContent = count;
+      document.getElementById('favorites-total').textContent = `${count} ${count === 1 ? 'guardado' : 'guardados'}`;
+    }
+
+    function renderFavorites() {
+      favoritesList.querySelectorAll('.favorite-item').forEach((item) => item.remove());
+      favoritesEmpty.hidden = favorites.length > 0;
+
+      favorites.forEach((name) => {
+        const source = [...productCards].find((card) => card.dataset.name === name);
+        if (!source) return;
+        const item = document.createElement('article');
+        item.className = 'favorite-item';
+        const image = document.createElement('img');
+        image.src = source.dataset.image;
+        image.alt = source.dataset.name;
+        const copy = document.createElement('div');
+        copy.className = 'favorite-item__copy';
+        const title = document.createElement('strong');
+        title.textContent = source.dataset.name;
+        const price = document.createElement('span');
+        price.textContent = source.dataset.price;
+        copy.append(title, price);
+        const remove = document.createElement('button');
+        remove.type = 'button';
+        remove.className = 'favorite-item__remove';
+        remove.textContent = 'Quitar';
+        remove.addEventListener('click', () => {
+          favorites = favorites.filter((favorite) => favorite !== name);
+          saveFavorites();
+        });
+        item.append(image, copy, remove);
+        favoritesList.append(item);
+      });
+      updateFavoriteButtons();
+    }
+
+    document.querySelectorAll('[data-favorite]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const name = button.closest('.product-card').dataset.name;
+        favorites = favorites.includes(name)
+          ? favorites.filter((favorite) => favorite !== name)
+          : [...favorites, name];
+        saveFavorites();
+      });
+    });
+    renderFavorites();
+
+    // FICHAS DE PRODUCTO
+    const productDialog = document.getElementById('product-dialog');
+    document.querySelectorAll('[data-product-open]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const card = button.closest('.product-card');
+        document.getElementById('product-dialog-title').textContent = card.dataset.name;
+        document.getElementById('product-dialog-description').textContent = card.dataset.description;
+        document.getElementById('product-dialog-price').textContent = card.dataset.price;
+        const image = document.getElementById('product-dialog-image');
+        image.src = card.dataset.image;
+        image.alt = card.dataset.name;
+        document.getElementById('product-dialog-contact').href =
+          `https://taplink.cc/kkori?utm_source=web&utm_medium=product&product=${encodeURIComponent(card.dataset.name)}`;
+        productDialog.showModal();
+      });
+    });
+
+    // CONFIGURADOR DE TARTAS
+    const cakeForm = document.getElementById('cake-form');
+    const cakeSummary = document.getElementById('cake-summary');
+    function updateCakeSummary() {
+      const data = new FormData(cakeForm);
+      const size = data.get('size');
+      const flavor = data.get('flavor');
+      const decoration = data.get('decoration');
+      const message = data.get('message') || 'Sin mensaje';
+      cakeSummary.innerHTML = `<strong>Tu idea KKORI</strong><span>Tamaño: ${size} · Sabor: ${flavor} · Decoración: ${decoration} · Mensaje: ${message.replace(/[<>]/g, '')}</span>`;
+    }
+    cakeForm.addEventListener('change', updateCakeSummary);
+    cakeForm.addEventListener('input', updateCakeSummary);
+    cakeForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const data = new FormData(cakeForm);
+      const message = [
+        '¡Hola, KKORI! Me gustaría consultar una tarta personalizada.',
+        `Tamaño: ${data.get('size')}`,
+        `Sabor: ${data.get('flavor')}`,
+        `Decoración: ${data.get('decoration')}`,
+        `Mensaje: ${data.get('message') || 'Sin mensaje'}`
+      ].join('\n');
+      if (WHATSAPP_NUMBER) {
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+      } else {
+        alert('La idea de tu tarta está lista. Para enviar la solicitud por WhatsApp, KKORI debe añadir su número oficial en el código. Por ahora puedes contactar desde el enlace de KKORI.');
+        window.open('https://whatsform.com/alad2t', '_blank', 'noopener');
+      }
+    });
+
+    // GALERÍA AMPLIABLE
+    const galleryDialog = document.getElementById('gallery-dialog');
+    document.querySelectorAll('[data-gallery-open]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const image = button.querySelector('img');
+        const largeImage = document.getElementById('gallery-dialog-image');
+        largeImage.src = image.src;
+        largeImage.alt = image.alt;
+        document.getElementById('gallery-dialog-caption').textContent = image.alt;
+        galleryDialog.showModal();
+      });
+    });
+
+    // CIERRE DE VENTANAS
+    document.querySelectorAll('[data-close-dialog]').forEach((button) => {
+      button.addEventListener('click', () => button.closest('dialog').close());
+    });
+    [productDialog, galleryDialog].forEach((dialog) => {
+      dialog.addEventListener('click', (event) => {
+        if (event.target === dialog) dialog.close();
+      });
+    });
+
+
+
+    // PESTAÑAS INTERACTIVAS: DESCUBRE EL MATCHA
+    const matchaContent = {
+      origin: {
+        title: 'Una tradición japonesa',
+        text: 'El matcha es té verde molido en un polvo muy fino, utilizado desde hace siglos en Japón y especialmente presente en la ceremonia del té.'
+      },
+      flavor: {
+        title: 'Un sabor único',
+        text: 'Su perfil combina notas vegetales, un ligero amargor y un final suave. En este helado, su intensidad se encuentra con una textura cremosa.'
+      },
+      properties: {
+        title: '¿Qué lo hace especial?',
+        text: 'El matcha contiene antioxidantes naturales y cafeína. Su composición puede variar según el tipo de té y la cantidad utilizada.'
+      }
+    };
+
+    const matchaTabs = document.querySelectorAll('[data-matcha-tab]');
+    const matchaPanel = document.getElementById('matcha-panel');
+
+    matchaTabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => {
+        const content = matchaContent[tab.dataset.matchaTab];
+        matchaTabs.forEach((item) => {
+          const active = item === tab;
+          item.classList.toggle('is-active', active);
+          item.setAttribute('aria-selected', String(active));
+          item.tabIndex = active ? 0 : -1;
+        });
+        matchaPanel.innerHTML = `<h4 class="icecream__panel-title">${content.title}</h4><p>${content.text}</p>`;
+        matchaPanel.setAttribute('aria-labelledby', tab.id);
+      });
+
+      tab.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+          event.preventDefault();
+          const direction = event.key === 'ArrowRight' ? 1 : -1;
+          const next = (index + direction + matchaTabs.length) % matchaTabs.length;
+          matchaTabs[next].focus();
+          matchaTabs[next].click();
+        }
+      });
+    });
+
+    // MINA: asistente guiada con respuestas preparadas (sin servicio externo de IA).
+    const minaWhatsapp = document.getElementById('mina-whatsapp');
+    minaWhatsapp.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('¡Hola, KKORI! Vengo desde el chat de Mina y quisiera hacer una consulta.')}`;
+
+    const minaPanel = document.getElementById('mina-panel');
+    const minaLauncher = document.getElementById('mina-launcher');
+    const minaClose = document.getElementById('mina-close');
+    const minaMessages = document.getElementById('mina-messages');
+    const minaForm = document.getElementById('mina-form');
+    const minaInput = document.getElementById('mina-input');
+    const minaQuickReplies = document.getElementById('mina-quick-replies');
+
+    function openMina() {
+      minaPanel.classList.add('mina__panel--open');
+      minaPanel.setAttribute('aria-hidden', 'false');
+      minaLauncher.setAttribute('aria-expanded', 'true');
+      minaInput.focus();
+    }
+
+    function closeMina() {
+      minaPanel.classList.remove('mina__panel--open');
+      minaPanel.setAttribute('aria-hidden', 'true');
+      minaLauncher.setAttribute('aria-expanded', 'false');
+      minaLauncher.focus();
+    }
+
+    function minaAddMessage(messageText, sender) {
+      const message = document.createElement('div');
+      message.className = `mina__message mina__message--${sender}`;
+      message.textContent = messageText;
+      minaMessages.appendChild(message);
+      minaMessages.scrollTop = minaMessages.scrollHeight;
+    }
+
+    function minaReply(choice) {
+      const replies = {
+        menu: '¡Claro! ♡ En nuestra carta encontrarás bebidas especiales y café, tartas de la casa, dulces, bagels y nuestro helado de matcha. Puedes consultar la carta completa en la web.',
+        cakes: '¡Qué ilusión! 🎂 Puedes contarnos el tamaño, sabor y estilo de decoración que imaginas en el apartado «Repostería». Al enviar tu idea, se abrirá WhatsApp con un resumen para que el equipo confirme disponibilidad y presupuesto.',
+        matcha: 'Si te gusta probar sabores diferentes, puedes descubrir nuestras opciones de matcha y ube en la carta. También tenemos helado de matcha por 7,00 €. 🍵',
+        location: '¡Estamos en Plaza de Olavide, Chamberí, Madrid! Puedes abrir el mapa desde el botón «Cómo llegar» de la sección de contacto. ♡',
+        hours: 'No quiero darte un horario incorrecto. Lo mejor es consultar el horario actualizado directamente con el equipo de KKORI por WhatsApp.',
+        human: '¡Por supuesto! Pulsa el botón de WhatsApp que tienes aquí debajo y podrás hablar directamente con el equipo de KKORI. ♡',
+        fallback: '¡Gracias por escribirme! Puedo ayudarte con el menú, las tartas, las bebidas y cómo llegar. Si necesitas confirmar disponibilidad, precios o un pedido, te paso con el equipo por WhatsApp. ♡'
+      };
+      minaAddMessage(replies[choice] || replies.fallback, 'bot');
+    }
+
+    minaLauncher.addEventListener('click', () => {
+      if (minaPanel.classList.contains('mina__panel--open')) closeMina();
+      else openMina();
+    });
+    minaClose.addEventListener('click', closeMina);
+
+    minaQuickReplies.addEventListener('click', (event) => {
+      const button = event.target.closest('[data-mina-choice]');
+      if (!button) return;
+      minaAddMessage(button.textContent.trim(), 'user');
+      minaReply(button.dataset.minaChoice);
+    });
+
+    minaForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const question = minaInput.value.trim();
+      if (!question) return;
+      minaAddMessage(question, 'user');
+      minaInput.value = '';
+      const normalized = question.toLocaleLowerCase('es');
+      let choice = 'fallback';
+      if (/tarta|torta|pastel|cumple|personaliz/.test(normalized)) choice = 'cakes';
+      else if (/menu|menú|carta|precio|precios|comida|dulce|bagel/.test(normalized)) choice = 'menu';
+      else if (/matcha|ube|cafe|café|bebida|helado/.test(normalized)) choice = 'matcha';
+      else if (/donde|dónde|ubicaci|direcci|llegar|plaza|olavide/.test(normalized)) choice = 'location';
+      else if (/horario|abren|cierran|abierto/.test(normalized)) choice = 'hours';
+      else if (/persona|humano|equipo|agente|whatsapp/.test(normalized)) choice = 'human';
+      window.setTimeout(() => minaReply(choice), 250);
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && minaPanel.classList.contains('mina__panel--open')) closeMina();
+    });
+  </script>
+
+</body>
+</html>
